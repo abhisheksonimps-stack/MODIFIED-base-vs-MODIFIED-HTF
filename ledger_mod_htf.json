@@ -1,18 +1,6 @@
 {
-  "equity": 9927.927126163122,
-  "open": [
-    {
-      "symbol": "XRPUSDT",
-      "side": "SELL",
-      "entry_ts": 1795870800000,
-      "entry": 0.9405,
-      "target": 0.893,
-      "sl": 0.957712,
-      "rr": 2.76,
-      "opened_at": "2026-11-28T20:55:52.572904+00:00",
-      "status": "OPEN"
-    }
-  ],
+  "equity": 9821.053094474451,
+  "open": [],
   "closed": [
     {
       "symbol": "SOLUSDT",
@@ -163,7 +151,22 @@
       "r_mult": 2.091,
       "closed_ts": 1794175200000,
       "equity_after": 9927.93
+    },
+    {
+      "symbol": "XRPUSDT",
+      "side": "SELL",
+      "entry_ts": 1795870800000,
+      "entry": 0.9405,
+      "target": 0.893,
+      "sl": 0.957712,
+      "rr": 2.76,
+      "opened_at": "2026-11-28T20:55:52.572904+00:00",
+      "status": "LOSS",
+      "net_pct": -1.97,
+      "r_mult": -1.076,
+      "closed_ts": 1796094000000,
+      "equity_after": 9821.05
     }
   ],
-  "last_scan_ts": 1796086800000
+  "last_scan_ts": 1796148000000
 }
