@@ -1,5 +1,5 @@
 {
-  "equity": 9821.053094474451,
+  "equity": 9718.513478341249,
   "open": [
     {
       "symbol": "ETHUSDT",
@@ -10,17 +10,6 @@
       "sl": 1470.1344,
       "rr": 2.9,
       "opened_at": "2026-12-09T00:09:49.384868+00:00",
-      "status": "OPEN"
-    },
-    {
-      "symbol": "SOLUSDT",
-      "side": "SELL",
-      "entry_ts": 1796742000000,
-      "entry": 58.92,
-      "target": 53.02,
-      "sl": 60.79134,
-      "rr": 3.15,
-      "opened_at": "2026-12-09T00:09:49.386634+00:00",
       "status": "OPEN"
     }
   ],
@@ -189,7 +178,22 @@
       "r_mult": -1.076,
       "closed_ts": 1796094000000,
       "equity_after": 9821.05
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "SELL",
+      "entry_ts": 1796742000000,
+      "entry": 58.92,
+      "target": 53.02,
+      "sl": 60.79134,
+      "rr": 3.15,
+      "opened_at": "2026-12-09T00:09:49.386634+00:00",
+      "status": "LOSS",
+      "net_pct": -3.316,
+      "r_mult": -1.044,
+      "closed_ts": 1796752800000,
+      "equity_after": 9718.51
     }
   ],
-  "last_scan_ts": 1796770800000
+  "last_scan_ts": 1796810400000
 }
