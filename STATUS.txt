@@ -1,3 +1,8 @@
-=== HTF TEST BOT — 2026-12-12 19:40 UTC ===
-MOD: 20 closed | win 25% | PF 0.86 | exp -0.263% | 0 open | equity $9,561 (-4.4%)
-MOD_HTF: 13 closed | win 23% | PF 0.66 | exp -0.710% | 0 open | equity $9,618 (-3.8%)
+=== HTF TEST BOT — 2026-12-13 08:35 UTC ===
+[MOD] NEW BUY BTCUSDT @ 48363.8900 tgt 51100.2400 sl 47310.3197 RR 2.6 (12-13 07:00)
+[MOD] NEW BUY ETHUSDT @ 1487.8400 tgt 1597.8700 sl 1448.9862 RR 2.83 (12-13 06:00)
+[MOD] NEW BUY BNBUSDT @ 453.4000 tgt 468.8000 sl 446.8944 RR 2.37 (12-13 04:00)
+[MOD] NEW BUY XRPUSDT @ 0.7906 tgt 0.8344 sl 0.7728 RR 2.45 (12-13 07:00)
+[MOD_HTF] NEW BUY ETHUSDT @ 1487.8400 tgt 1597.8700 sl 1448.9862 RR 2.83 (12-13 06:00)
+MOD: 20 closed | win 25% | PF 0.86 | exp -0.263% | 4 open | equity $9,561 (-4.4%)
+MOD_HTF: 13 closed | win 23% | PF 0.66 | exp -0.710% | 1 open | equity $9,618 (-3.8%)
