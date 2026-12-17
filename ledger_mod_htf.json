@@ -1,6 +1,18 @@
 {
   "equity": 9516.693572851,
-  "open": [],
+  "open": [
+    {
+      "symbol": "XRPUSDT",
+      "side": "BUY",
+      "entry_ts": 1797519600000,
+      "entry": 0.7727,
+      "target": 0.9414,
+      "sl": 0.71377,
+      "rr": 2.86,
+      "opened_at": "2026-12-17T18:26:52.561656+00:00",
+      "status": "OPEN"
+    }
+  ],
   "closed": [
     {
       "symbol": "SOLUSDT",
@@ -213,5 +225,5 @@
       "equity_after": 9516.69
     }
   ],
-  "last_scan_ts": 1797508800000
+  "last_scan_ts": 1797526800000
 }
