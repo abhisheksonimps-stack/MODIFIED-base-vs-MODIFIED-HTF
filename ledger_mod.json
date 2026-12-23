@@ -11,6 +11,39 @@
       "rr": 2.69,
       "opened_at": "2026-12-17T18:26:52.551961+00:00",
       "status": "OPEN"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "side": "BUY",
+      "entry_ts": 1797976800000,
+      "entry": 48042.61,
+      "target": 59639.82,
+      "sl": 44862.62494,
+      "rr": 3.65,
+      "opened_at": "2026-12-23T02:22:53.019030+00:00",
+      "status": "OPEN"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "side": "BUY",
+      "entry_ts": 1797976800000,
+      "entry": 61.19,
+      "target": 72.89,
+      "sl": 56.70636,
+      "rr": 2.61,
+      "opened_at": "2026-12-23T02:22:53.022682+00:00",
+      "status": "OPEN"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "side": "BUY",
+      "entry_ts": 1797976800000,
+      "entry": 462.6,
+      "target": 528.56,
+      "sl": 438.2218,
+      "rr": 2.71,
+      "opened_at": "2026-12-23T02:22:53.024585+00:00",
+      "status": "OPEN"
     }
   ],
   "closed": [
@@ -375,5 +408,5 @@
       "equity_after": 9158.42
     }
   ],
-  "last_scan_ts": 1797969600000
+  "last_scan_ts": 1797987600000
 }
