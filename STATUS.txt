@@ -1,3 +1,3 @@
-=== HTF TEST BOT — 2026-12-24 23:27 UTC ===
+=== HTF TEST BOT — 2026-12-25 06:02 UTC ===
 MOD: 24 closed | win 21% | PF 0.7 | exp -0.596% | 4 open | equity $9,158 (-8.4%)
 MOD_HTF: 14 closed | win 21% | PF 0.6 | exp -0.856% | 4 open | equity $9,517 (-4.8%)
